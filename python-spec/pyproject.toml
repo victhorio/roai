@@ -1,0 +1,10 @@
+[project]
+name = "roai-python-spec"
+version = "0.1.0"
+description = "Very simple OpenAI API streaming functionality implemented in Python for reference."
+requires-python = ">=3.12"
+dependencies = [
+    "attrs>=25.4.0",
+    "httpx>=0.28.1",
+    "pydantic>=2.12.4",
+]
